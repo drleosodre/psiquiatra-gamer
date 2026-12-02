@@ -717,7 +717,7 @@
     },
     {
       "slug": "tga-2026-007-first-light",
-      "status": "pendente",
+      "status": "publicado",
       "pt": {
         "chip_classe": "analises",
         "chip_card": "Análises",
@@ -733,7 +733,8 @@
         "titulo": "007 First Light: what you have to become to earn a number",
         "descricao": "Bond's origin story, a Game of the Year nominee, read through Winnicott's false self.",
         "resumo_feed": "bond's origin and the spy's false self"
-      }
+      },
+      "publicado_em": "2026-12-02"
     },
     {
       "slug": "tga-2026-control-resonant",
