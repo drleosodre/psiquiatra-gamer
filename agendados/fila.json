@@ -738,7 +738,7 @@
     },
     {
       "slug": "tga-2026-control-resonant",
-      "status": "pendente",
+      "status": "publicado",
       "pt": {
         "chip_classe": "analises",
         "chip_card": "Análises",
@@ -754,7 +754,8 @@
         "titulo": "Control Resonant: the fear no one received comes back nameless",
         "descricao": "Bion and Control Resonant: the nameless dread born when no one receives what we feel.",
         "resumo_feed": "nameless dread and a bureau that only files"
-      }
+      },
+      "publicado_em": "2026-12-03"
     },
     {
       "slug": "tga-2026-phantom-blade-zero",

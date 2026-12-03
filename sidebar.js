@@ -2,6 +2,7 @@
    Ao publicar um post novo, adicionar um item no início do array POSTS abaixo. */
 (function(){
   var POSTS = [
+    {s:"tga-2026-control-resonant", t:"Control Resonant: o medo que ninguém recebeu volta sem nome", g:null, c:"analises"},
     {s:"tga-2026-007-first-light", t:"007 First Light: o que é preciso virar para merecer um número", g:null, c:"analises"},
     {s:"tga-2026-resident-evil-requiem", t:"Resident Evil Requiem e a heroína que tem medo", g:null, c:"analises"},
     {s:"tga-2026-ocarina-of-time", t:"Ocarina of Time: o remake não compete com o jogo, compete com a lembrança", g:null, c:"analises"},
