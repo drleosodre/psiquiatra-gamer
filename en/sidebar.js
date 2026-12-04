@@ -2,6 +2,7 @@
    When publishing a new post, add an item to the top of the POSTS array below. */
 (function(){
   var POSTS = [
+    {s:"tga-2026-phantom-blade-zero", t:"Phantom Blade Zero: the hero who plays with 66 days to live", g:null, c:"analises"},
     {s:"tga-2026-control-resonant", t:"Control Resonant: the fear no one received comes back nameless", g:null, c:"analises"},
     {s:"tga-2026-007-first-light", t:"007 First Light: what you have to become to earn a number", g:null, c:"analises"},
     {s:"tga-2026-resident-evil-requiem", t:"Resident Evil Requiem and the heroine who is afraid", g:null, c:"analises"},

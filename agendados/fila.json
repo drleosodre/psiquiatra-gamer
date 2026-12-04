@@ -759,7 +759,7 @@
     },
     {
       "slug": "tga-2026-phantom-blade-zero",
-      "status": "pendente",
+      "status": "publicado",
       "pt": {
         "chip_classe": "analises",
         "chip_card": "Análises",
@@ -775,7 +775,8 @@
         "titulo": "Phantom Blade Zero: the hero who plays with 66 days to live",
         "descricao": "Freud and the death no one believes in: Soul's deadline and the player's spare lives.",
         "resumo_feed": "the death deadline and the immortality of the unconscious"
-      }
+      },
+      "publicado_em": "2026-12-04"
     },
     {
       "slug": "tga-2026-gta-6",
