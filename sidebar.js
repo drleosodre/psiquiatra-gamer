@@ -2,6 +2,7 @@
    Ao publicar um post novo, adicionar um item no início do array POSTS abaixo. */
 (function(){
   var POSTS = [
+    {s:"tga-2026-gta-6", t:"GTA 6, o favorito: por que é tão fácil torcer contra o gigante", g:null, c:"cultura"},
     {s:"tga-2026-phantom-blade-zero", t:"Phantom Blade Zero: o herói que joga com 66 dias de vida", g:null, c:"analises"},
     {s:"tga-2026-control-resonant", t:"Control Resonant: o medo que ninguém recebeu volta sem nome", g:null, c:"analises"},
     {s:"tga-2026-007-first-light", t:"007 First Light: o que é preciso virar para merecer um número", g:null, c:"analises"},

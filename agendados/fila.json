@@ -780,7 +780,7 @@
     },
     {
       "slug": "tga-2026-gta-6",
-      "status": "pendente",
+      "status": "publicado",
       "pt": {
         "chip_classe": "cultura",
         "chip_card": "Cultura Gamer",
@@ -796,7 +796,8 @@
         "titulo": "GTA 6, the favorite: why it's so easy to root against the giant",
         "descricao": "Eight nominations and a 99: Freud's \"wrecked by success\" reads the backlash against GTA 6.",
         "resumo_feed": "the runaway favorite and rooting against the giant"
-      }
+      },
+      "publicado_em": "2026-12-08"
     }
   ]
 }
