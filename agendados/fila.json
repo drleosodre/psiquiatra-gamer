@@ -798,6 +798,146 @@
         "resumo_feed": "the runaway favorite and rooting against the giant"
       },
       "publicado_em": "2026-12-08"
+    },
+    {
+      "slug": "tga-2026-resultado",
+      "status": "pendente",
+      "pt": {
+        "chip_classe": "cultura",
+        "chip_card": "Cultura Gamer",
+        "chip_feed": "Cultura",
+        "titulo": "GTA 6 venceu quase tudo, e mesmo assim a briga não acabou",
+        "descricao": "GTA 6 levou oito prêmios e virou alvo do \"comprado\": Melanie Klein lê a inveja do bom.",
+        "resumo_feed": "o favorito venceu e a briga continuou"
+      },
+      "en": {
+        "chip_classe": "cultura",
+        "chip_card": "Gamer Culture",
+        "chip_feed": "Culture",
+        "titulo": "GTA 6 won almost everything, and the fight still didn't end",
+        "descricao": "GTA 6 took eight awards and got called \"bought\": Melanie Klein reads envy of the good.",
+        "resumo_feed": "the favorite won and the fight went on"
+      }
+    },
+    {
+      "slug": "gta-6-girlsgta",
+      "status": "pendente",
+      "pt": {
+        "chip_classe": "cultura",
+        "chip_card": "Cultura Gamer",
+        "chip_feed": "Cultura",
+        "titulo": "Vestir Lucia entre mulheres: o r/GirlsGTA e a feminilidade como máscara",
+        "descricao": "O r/GirlsGTA passou de 450 mil membros vestindo Lucia: Joan Riviere e a máscara sem rosto.",
+        "resumo_feed": "vestir lucia só entre mulheres"
+      },
+      "en": {
+        "chip_classe": "cultura",
+        "chip_card": "Gamer Culture",
+        "chip_feed": "Culture",
+        "titulo": "Dressing Lucia among women: r/GirlsGTA and womanliness as a masquerade",
+        "descricao": "r/GirlsGTA passed 450,000 members dressing Lucia: Joan Riviere and the faceless mask.",
+        "resumo_feed": "dressing lucia among women only"
+      }
+    },
+    {
+      "slug": "gta-6-chato-limites",
+      "status": "pendente",
+      "pt": {
+        "chip_classe": "analises",
+        "chip_card": "Análises",
+        "chip_feed": "Análise",
+        "titulo": "GTA 6 te limita? Por que o prazer precisa de um obstáculo",
+        "descricao": "A queixa de que GTA 6 te limita e Freud (1912): sem obstáculo, o desejo não sobe.",
+        "resumo_feed": "o limite que faz o desejo subir"
+      },
+      "en": {
+        "chip_classe": "analises",
+        "chip_card": "Analyses",
+        "chip_feed": "Analysis",
+        "titulo": "Does GTA 6 limit you? Why pleasure needs an obstacle",
+        "descricao": "The complaint that GTA 6 limits you and Freud (1912): without an obstacle, desire won't rise.",
+        "resumo_feed": "the limit that makes desire rise"
+      }
+    },
+    {
+      "slug": "natal-videogame-familia",
+      "status": "pendente",
+      "pt": {
+        "chip_classe": "conceitos",
+        "chip_card": "Conceitos",
+        "chip_feed": "Conceito",
+        "titulo": "O jogador de fone no canto da ceia: sozinho, mas na sala",
+        "descricao": "O jogador de fone no canto da ceia e Winnicott: a capacidade de estar só na presença de alguém.",
+        "resumo_feed": "estar só na presença da família"
+      },
+      "en": {
+        "chip_classe": "conceitos",
+        "chip_card": "Concept",
+        "chip_feed": "Concept",
+        "titulo": "The gamer with headphones in the corner at Christmas: alone, but in the room",
+        "descricao": "The gamer in the corner at Christmas and Winnicott: the capacity to be alone in someone's presence.",
+        "resumo_feed": "being alone in the family's presence"
+      }
+    },
+    {
+      "slug": "gta-6-conquista-proibida",
+      "status": "pendente",
+      "pt": {
+        "chip_classe": "cultura",
+        "chip_card": "Cultura Gamer",
+        "chip_feed": "Cultura",
+        "titulo": "GTA 6 escreveu o palavrão, e o Xbox puniu quem o carregou",
+        "descricao": "Uma conquista de GTA 6 rendeu suspensões no Xbox. Freud e o tabu: quem toca o proibido vira tabu.",
+        "resumo_feed": "a conquista chula e o mensageiro punido"
+      },
+      "en": {
+        "chip_classe": "cultura",
+        "chip_card": "Gamer Culture",
+        "chip_feed": "Culture",
+        "titulo": "GTA 6 wrote the swear word, and Xbox punished whoever carried it",
+        "descricao": "A GTA 6 achievement got Xbox players suspended. Freud on taboo: touch the forbidden, become it.",
+        "resumo_feed": "the crude achievement and the punished messenger"
+      }
+    },
+    {
+      "slug": "remakes-tga-2026",
+      "status": "pendente",
+      "pt": {
+        "chip_classe": "cultura",
+        "chip_card": "Cultura Gamer",
+        "chip_feed": "Cultura",
+        "titulo": "Remakes no The Game Awards: a diferença entre repetir e elaborar o passado",
+        "descricao": "BioShock, KOTOR e Veronica voltaram no TGA 2026: Freud separa repetir o passado de elaborá-lo.",
+        "resumo_feed": "por que a indústria e o público preferem voltar"
+      },
+      "en": {
+        "chip_classe": "cultura",
+        "chip_card": "Gamer Culture",
+        "chip_feed": "Culture",
+        "titulo": "Remakes at The Game Awards: the difference between repeating and working through the past",
+        "descricao": "BioShock, KOTOR and Veronica returned at TGA 2026: Freud on repeating vs working through.",
+        "resumo_feed": "why the industry and players prefer to go back"
+      }
+    },
+    {
+      "slug": "gta-6-online-espera",
+      "status": "pendente",
+      "pt": {
+        "chip_classe": "conceitos",
+        "chip_card": "Conceitos",
+        "chip_feed": "Conceito",
+        "titulo": "Treze anos de espera, um mês de jogo: por que já queremos o GTA 6 online",
+        "descricao": "O GTA 6 chegou e o desejo já mira o online: Freud e os substitutos que nunca bastam.",
+        "resumo_feed": "o desejo que já mira o online e os substitutos que nunca bastam"
+      },
+      "en": {
+        "chip_classe": "conceitos",
+        "chip_card": "Concept",
+        "chip_feed": "Concept",
+        "titulo": "Thirteen years of waiting, one month of play: why we already want GTA 6 Online",
+        "descricao": "GTA 6 arrived and desire already aims at online: Freud and substitutes that never suffice.",
+        "resumo_feed": "desire already aiming at online and substitutes that never suffice"
+      }
     }
   ]
 }
