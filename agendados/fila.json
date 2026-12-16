@@ -801,7 +801,7 @@
     },
     {
       "slug": "tga-2026-resultado",
-      "status": "pendente",
+      "status": "publicado",
       "pt": {
         "chip_classe": "cultura",
         "chip_card": "Cultura Gamer",
@@ -817,7 +817,8 @@
         "titulo": "GTA 6 won almost everything, and the fight still didn't end",
         "descricao": "GTA 6 took eight awards and got called \"bought\": Melanie Klein reads envy of the good.",
         "resumo_feed": "the favorite won and the fight went on"
-      }
+      },
+      "publicado_em": "2026-12-16"
     },
     {
       "slug": "gta-6-girlsgta",
