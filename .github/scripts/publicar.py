@@ -5,7 +5,8 @@ Robo de publicacao do Psiquiatra Gamer.
 
 O que faz, em uma execucao:
   1. Le agendados/fila.json e pega o PRIMEIRO post com status "pendente".
-  2. Copia agendados/<slug>.html      -> <slug>.html        (raiz do site, PT)
+  2. Copia agendados/<slug>.html      -> <slug>.html        (raiz do site, PT),
+     gravando a data de publicacao no JSON-LD e na byline
      Copia agendados/en/<slug>.html   -> en/<slug>.html     (versao EN)
   3. Insere o card no index.html (PT) e no en/index.html (EN).
   4. Insere o item de feed e o item de data em analises.html e en/analises.html.
@@ -102,6 +103,37 @@ def bloco_sitemap(slug, hoje):
     return url(slug + ".html") + url("en/" + slug + ".html")
 
 
+# ---------- data de publicacao no post (SEO) ----------
+
+MESES = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho",
+         "agosto", "setembro", "outubro", "novembro", "dezembro"]
+MONTHS = ["January", "February", "March", "April", "May", "June", "July",
+          "August", "September", "October", "November", "December"]
+LD_RE = re.compile(r'(<script type="application/ld\+json">\s*)(.*?)(\s*</script>)', re.S)
+
+
+def carimbar_data(texto, hoje, idioma):
+    """Grava datePublished/dateModified no JSON-LD BlogPosting e a data visivel na byline."""
+    m = LD_RE.search(texto.split("</head>")[0])
+    if m:
+        try:
+            ld = json.loads(m.group(2))
+        except ValueError:
+            ld = None
+        if ld is not None and ld.get("@type") == "BlogPosting":
+            ld["datePublished"] = hoje
+            ld["dateModified"] = hoje
+            texto = texto[:m.start(2)] + json.dumps(ld, ensure_ascii=False) + texto[m.end(2):]
+    if "<time datetime=" not in texto:
+        a, mes, d = hoje.split("-")
+        rotulo = ("%d de %s de %s" % (int(d), MESES[int(mes) - 1], a)) if idioma == "pt" \
+            else ("%s %d, %s" % (MONTHS[int(mes) - 1], int(d), a))
+        tag = '<time datetime="%s">%s</time> <span class="dot"></span> ' % (hoje, rotulo)
+        texto = re.sub(r'(<div class="byline">[^<]*?<span class="dot"></span> )',
+                       lambda mm: mm.group(1) + tag, texto, count=1)
+    return texto
+
+
 # ---------- programa principal ----------
 
 def main():
@@ -188,8 +220,8 @@ def main():
         "</urlset>", bloco_sitemap(slug, hoje) + "</urlset>", 1)
 
     # --- a partir daqui grava no disco ---
-    shutil.copyfile(origem_pt, os.path.join(RAIZ, slug + ".html"))
-    shutil.copyfile(origem_en, os.path.join(RAIZ, "en", slug + ".html"))
+    gravar(os.path.join(RAIZ, slug + ".html"), carimbar_data(ler(origem_pt), hoje, "pt"))
+    gravar(os.path.join(RAIZ, "en", slug + ".html"), carimbar_data(ler(origem_en), hoje, "en"))
     for nome, caminho in alvos.items():
         gravar(caminho, conteudo[nome])
 
