@@ -2,6 +2,7 @@
    When publishing a new post, add an item to the top of the POSTS array below. */
 (function(){
   var POSTS = [
+    {s:"gta-6-girlsgta", t:"Dressing Lucia among women: r/GirlsGTA and womanliness as a masquerade", g:null, c:"cultura"},
     {s:"tga-2026-resultado", t:"GTA 6 won almost everything, and the fight still didn't end", g:null, c:"cultura"},
     {s:"tga-2026-gta-6", t:"GTA 6, the favorite: why it's so easy to root against the giant", g:null, c:"cultura"},
     {s:"tga-2026-phantom-blade-zero", t:"Phantom Blade Zero: the hero who plays with 66 days to live", g:null, c:"analises"},

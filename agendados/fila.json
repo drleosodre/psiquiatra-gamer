@@ -822,7 +822,7 @@
     },
     {
       "slug": "gta-6-girlsgta",
-      "status": "pendente",
+      "status": "publicado",
       "pt": {
         "chip_classe": "cultura",
         "chip_card": "Cultura Gamer",
@@ -838,7 +838,8 @@
         "titulo": "Dressing Lucia among women: r/GirlsGTA and womanliness as a masquerade",
         "descricao": "r/GirlsGTA passed 450,000 members dressing Lucia: Joan Riviere and the faceless mask.",
         "resumo_feed": "dressing lucia among women only"
-      }
+      },
+      "publicado_em": "2026-12-18"
     },
     {
       "slug": "gta-6-chato-limites",
